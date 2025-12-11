@@ -1,10 +1,10 @@
-import Navbar from ".src/components/Navbar";
-import HeroSection from ".src/components/HeroSection";
-import PillarsSection from ".src/components/PillarsSection";
-import ScheduleSection from ".src/components/ScheduleSection";
-import ProjectShowcase from ".src/components/ProjectShowcase";
-import Testimonials from ".src/components/Testimonials";
-import Footer from ".src/components/Footer";
+import Navbar from "./components/Navbar";
+import HeroSection from "./components/HeroSection";
+import PillarsSection from "./components/PillarsSection";
+import ScheduleSection from "./components/ScheduleSection";
+import ProjectShowcase from "./components/ProjectShowcase";
+import Testimonials from "./components/Testimonials";
+import Footer from "./components/Footer";
 
 export default function Home() {
     return (
